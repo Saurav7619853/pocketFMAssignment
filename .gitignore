@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime persistence (regenerated at runtime; products.json is kept as seed)
+app/data/carts.json
+app/data/orders.json
+app/data/payments.json
+
+# Editor / OS
+.cursor/
+.DS_Store

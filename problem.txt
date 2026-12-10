@@ -1,0 +1,22 @@
+Design and implement a basic e-commerce platform.
+
+A customer should be able to:
+- Browse available products.
+- Add products to a shopping cart.
+- Update product quantities in the cart.
+- Remove products from the cart.
+- Place an order using the items in their cart.
+
+Entities
+
+product (id,name,price,count)
+user (id,phoneNumber,email,name)
+cart (id,userId,List<Item>,staus(CHECKEDOUT/NOT)) // Item (productId,quantity)
+order (id,cartId,amount,staus (PLACED/INPROGRESS/INITIATED/CANCELLED),paymentId)
+payment (id,idempodencyId,mode,PaymentType(Card/UPI))
+
+Now using the cart we will place a order and do the payment.
+
+
+
+

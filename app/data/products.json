@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 999.0,
+    "count": 25
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15",
+    "price": 799.0,
+    "count": 40
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S24",
+    "price": 899.0,
+    "count": 0
+  },
+  {
+    "id": 4,
+    "name": "Google Pixel 9",
+    "price": 699.0,
+    "count": 15
+  },
+  {
+    "id": 5,
+    "name": "OnePlus 12",
+    "price": 649.0,
+    "count": 8
+  },
+  {
+    "id": 6,
+    "name": "Sony WH-1000XM5 Headphones",
+    "price": 349.0,
+    "count": 49
+  },
+  {
+    "id": 7,
+    "name": "Apple AirPods Pro",
+    "price": 249.0,
+    "count": 0
+  },
+  {
+    "id": 8,
+    "name": "iPad Air",
+    "price": 599.0,
+    "count": 12
+  },
+  {
+    "id": 9,
+    "name": "MacBook Air M3",
+    "price": 1099.0,
+    "count": 7
+  },
+  {
+    "id": 10,
+    "name": "Dell XPS 13 Laptop",
+    "price": 1199.0,
+    "count": 3
+  }
+]
